@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T06:27:28.277140+00:00",
+  "generated_at": "2026-12-26T06:24:55.831990+00:00",
   "total_records": 57,
-  "duration_s": 5.79,
+  "duration_s": 7.55,
   "sources": [
     {
       "name": "seed",
@@ -14,28 +14,28 @@
       "name": "cruise_outbreak",
       "ok": true,
       "records": 1,
-      "duration_s": 2.16,
+      "duration_s": 2.34,
       "error": null
     },
     {
       "name": "who_event",
       "ok": true,
       "records": 5,
-      "duration_s": 1.08,
+      "duration_s": 1.72,
       "error": null
     },
     {
       "name": "nndss",
       "ok": true,
       "records": 23,
-      "duration_s": 0.87,
+      "duration_s": 1.87,
       "error": null
     },
     {
       "name": "argentina",
       "ok": true,
       "records": 1,
-      "duration_s": 0.25,
+      "duration_s": 0.28,
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "name": "ecdc",
       "ok": true,
       "records": 0,
-      "duration_s": 0.25,
+      "duration_s": 0.06,
       "error": null
     },
     {
@@ -84,7 +84,7 @@
       "name": "pubmed",
       "ok": true,
       "records": 25,
-      "duration_s": 0.34,
+      "duration_s": 0.58,
       "error": null
     },
     {
